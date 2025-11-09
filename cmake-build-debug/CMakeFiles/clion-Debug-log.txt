@@ -1,0 +1,5 @@
+"C:\Users\abood\AppData\Local\JetBrains\CLion 2024.2.0.1\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Users/abood/AppData/Local/JetBrains/CLion 2024.2.0.1/bin/ninja/win/x64/ninja.exe" -G Ninja -S C:\Users\abood\OneDrive\Desktop\ENGR2024\aboodhoo\homework\hw7 -B C:\Users\abood\OneDrive\Desktop\ENGR2024\aboodhoo\homework\hw7\cmake-build-debug
+-- Found SFML 2.6.1 in C:/Program Files/SFML-2.6.1/include
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: C:/Users/abood/OneDrive/Desktop/ENGR2024/aboodhoo/homework/hw7/cmake-build-debug
